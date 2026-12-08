@@ -43,7 +43,7 @@
     "nanomatch": "^1.2.13",
     "openapi-backend": "^5.26.0",
     "pdfkit": "^0.21.0",
-    "qrcode": "^1.5.3",
+    "qrcode": "^1.5.4",
     "sharp": "^0.35.5",
     "superagent": "^10.4.1",
     "uuid": "11.1.1"
@@ -63,7 +63,7 @@
     "@types/ms": "^2.1.0",
     "@types/node": "^26.6.6",
     "@types/pdfkit": "^0.13.4",
-    "@types/qrcode": "^1.5.5",
+    "@types/qrcode": "^1.5.6",
     "@types/supertest": "^7.2.1",
     "@types/uuid": "^9.0.2",
     "@vitest/coverage-v8": "^5.0.5",
