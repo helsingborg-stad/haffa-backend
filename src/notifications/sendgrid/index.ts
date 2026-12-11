@@ -1,6 +1,6 @@
 import {
   createSendGridNotifications,
-  tryCreateSendGridNofificationsFromEnv,
+  tryCreateSendGridNotificationsFromEnv,
 } from './sendgrid-notifications'
 
-export { createSendGridNotifications, tryCreateSendGridNofificationsFromEnv }
+export { createSendGridNotifications, tryCreateSendGridNotificationsFromEnv }

@@ -4,7 +4,7 @@ import type { NotificationService } from '../types'
 import { createSendGridMailSender } from './sendgrid-mail-sender'
 import type { SendGridConfig } from './types'
 
-export const tryCreateSendGridNofificationsFromEnv = (
+export const tryCreateSendGridNotificationsFromEnv = (
   startupLog: StartupLog
 ): NotificationService | null => {
   const apiKey = getEnv('SENDGRID_API_KEY', { fallback: '' })
