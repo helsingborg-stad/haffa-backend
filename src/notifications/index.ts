@@ -10,7 +10,7 @@ import {
   tryCreateEmailUserNotifications,
   tryCreatePhoneUserNotifications,
 } from './filtered-user-notifications'
-import { tryCreateSendGridNofificationsFromEnv } from './sendgrid'
+import { tryCreateSendGridNotificationsFromEnv } from './sendgrid'
 import type { NotificationService } from './types'
 
 export const createNotificationServiceFromEnv = (
@@ -66,7 +66,7 @@ export const createNullNotificationService = (): NotificationService => ({
 
 const tryCreateMailNotificationsFromEnv = (startupLog: StartupLog) =>
   tryCreateEmailUserNotifications(
-    tryCreateSendGridNofificationsFromEnv(startupLog) ||
+    tryCreateSendGridNotificationsFromEnv(startupLog) ||
       tryCreateBrevoNotificationsFromEnv(startupLog)
   )
 
